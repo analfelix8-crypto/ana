@@ -1,0 +1,19 @@
+using System;
+
+class Fatorial
+{
+    static void Main()
+    {
+        Console.Write("Digite um número: ");
+        int n = int.Parse(Console.ReadLine());
+
+        int resultado = 1;
+
+        for (int i = 1; i <= n; i++)
+        {
+            resultado *= i;
+        }
+
+        Console.WriteLine("Fatorial: " + resultado);
+    }
+}
